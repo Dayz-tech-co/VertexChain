@@ -8,6 +8,8 @@ from datetime import datetime, timedelta, timezone
 
 try:
     import boto3
+import utils.transport
+import utils.session
 except ImportError:
     print("boto3 required: pip install boto3", file=sys.stderr)
     sys.exit(1)
